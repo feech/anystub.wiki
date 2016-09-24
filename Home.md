@@ -18,6 +18,7 @@ public class WorkerTest {
     @Test
     public void xxTest() throws IOException {
         assertEquals("fixed", worker.get());
+        assertEquals(1, base.times());
     }
 
     @TestConfiguration

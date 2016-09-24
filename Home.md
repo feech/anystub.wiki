@@ -1,1 +1,1 @@
-[repository move to organization's repository](https://github.com/anystub/anystub)
+The repository move to organization's repository. [go there](https://github.com/anystub/anystub)

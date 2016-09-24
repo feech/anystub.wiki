@@ -16,7 +16,8 @@ public class WorkerTest {
     Worker worker;
 
     @Test
-    public void xxTest() throws IOException {
+    public void easyTest() throws IOException {
+        base.clear();
         assertEquals("fixed", worker.get());
         assertEquals(1, base.times());
     }
